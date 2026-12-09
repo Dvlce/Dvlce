@@ -5,10 +5,9 @@ Studente di **Telecomunicazioni** presso l'I.S.I.S. "A. Malignani" di Udine, svi
 ## Progetti principali
 
 * **Indie 2D / ASCII Platformer (`Nox`, `Antinox`, `Uriel`)** — Sviluppo in **C++** (con **Raylib**) e **Unity**, con attenzione a fisica di movimento (incluso il momentum del downward-dash), illuminazione, effetti particellari (pioggia/neve), sublayer decorativi statici e zone di focus della telecamera.
-* **ZoroAI** — Launcher da terminale data-driven in **C++** con fuzzy search basato su distanza di Levenshtein per eseguire script di automazione esterni in formato `.txt`.
+* **Tramonto / Alba Ai** , Ai locale hostabile su rasperry pi5 modello qwen da 1GB o customizzabile, utile per psicologo personale, tramonto si basa come quaderno personale / strumento per prendere appunti con reverse engeeniring di cisco packet tracer e multisim, hostabile tutto localmente!
 * **Diana (Local AI Assistant)** — Assistente AI locale da terminale su **Raspberry Pi 5** basato su **Ollama**, con clip vocali (`voce_diana.wav`) e icone Sixel nel terminale (`Diana_Icon.png`).
-* **Protogen Cosplay Head (Elettronica & 3D)** — Progetto di prototipazione con stampa 3D in PLA (su Sovol SV07), finitura e levigatura a umido, matrici LED, controller **Arduino** e **Raspberry Pi**, ventole e magneti.
-* **Geometry Dash Custom Levels & Tooling** — Creazione di livelli e studio di trigger e stili visivi (tra cui *Beloved*, *antilovers*, *dulca 2* e *yyy*).
+
 
 ## Stack, linguaggi e strumenti
 
